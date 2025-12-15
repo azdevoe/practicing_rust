@@ -1,0 +1,16 @@
+                                integers
+i is from 8-128 they are for representing unsigned they range from -2**n-1 to 2**n-1
+u is also from 8-128 for repping signed ranging from 0 to 2**n-1
+
+                        floating numbers
+                        f32-f64
+
+                        character
+char for representing single letters 'a'
+
+syntax for array is let arr:[i32;5] = [1,2,3,4,5]  notice wwe put the size and the type
+for strings :[&str;5]
+
+tuple let human :(string,i32,bool) = ("alice",44,true) notice that tuples use" ," when defining the type
+
+formatter {:?} {}
