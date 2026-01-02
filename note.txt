@@ -14,3 +14,9 @@ for strings :[&str;5]
 tuple let human :(string,i32,bool) = ("alice",44,true) notice that tuples use" ," when defining the type
 
 formatter {:?} {}
+
+
+cargo new folder_name --vcs none
+
+
+put your self out there
